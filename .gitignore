@@ -1,0 +1,19 @@
+# Maven build output
+/target/
+
+# IDE specific files
+/.idea/
+*.iml
+
+# VS Code
+/.vscode/
+
+# Copilot customization
+/.github/copilot-instructions.md
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
